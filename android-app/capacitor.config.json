@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.signalfxstudio",
+  "appName": "SIGNAL FX",
+  "webDir": "www",
+  "backgroundColor": "#0A0C10",
+  "android": {
+    "allowMixedContent": false
+  }
+}
